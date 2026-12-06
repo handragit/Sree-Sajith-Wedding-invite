@@ -63,7 +63,7 @@ export const wedding = {
       title: "Wedding Ceremonies & Celebration",
       date: "2026-12-14",
       displayDate: "14 December 2026",
-      time: "From 11:00 AM",
+      time: "From 9:00 AM",
       venue: "K. R. Thekkedath Mana",
       address: manaAddress,
       mapUrl: mapsSearch(`K. R. Thekkedath Mana, ${manaAddress}`),
